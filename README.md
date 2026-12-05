@@ -1,6 +1,7 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
 ---
+| **Name:** | Aravind Kumar.P | **Reg. No.:** |26018890 |
 
 ## AIM
 
@@ -62,15 +63,15 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Full wave bridge rectifier without filter
 
-<img width="937" height="365" alt="image" src="https://github.com/user-attachments/assets/60861b47-0592-497b-a728-60470a2ee8ae" />
+<img width="905" height="457" alt="image" src="https://github.com/user-attachments/assets/e50a1625-a2db-443e-bd04-0391be27f60e" />
+
 
 **Figure 3:** Full wave bridge rectifier without filter
 
 
 ### Full wave bridge rectifier with filter
 
-<img width="902" height="310" alt="image" src="https://github.com/user-attachments/assets/9b7b2e4a-febc-474e-8128-e87708737076" />
-
+<img width="930" height="357" alt="image" src="https://github.com/user-attachments/assets/9ad6f525-47e8-4e09-9a58-74548262d9da" />
 
 **Figure 4:** Full wave bridge rectifier with filter
 
@@ -151,6 +152,8 @@ Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load
  <img width="1600" height="371" alt="WhatsApp Image 2026-12-05 at 7 55 30 PM" src="https://github.com/user-attachments/assets/e0f64667-f2e3-40e0-86bd-42e5c1f37d7f" />
 
 ## Full wave rectifier:
+<img width="815" height="307" alt="image" src="https://github.com/user-attachments/assets/bb766d81-bdb1-4c6b-8f92-9e5686c6ae60" />
+
 
 
 ### MODEL graph:
