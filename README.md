@@ -63,7 +63,7 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Full wave bridge rectifier without filter
 
-<img width="905" height="457" alt="image" src="https://github.com/user-attachments/assets/e50a1625-a2db-443e-bd04-0391be27f60e" />
+<img width="1600" height="663" alt="WhatsApp Image 2026-12-05 at 8 56 29 PM" src="https://github.com/user-attachments/assets/3a6ebbd3-f188-45de-bbb3-82693eabdcc9" />
 
 
 **Figure 3:** Full wave bridge rectifier without filter
@@ -71,7 +71,7 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Full wave bridge rectifier with filter
 
-<img width="930" height="357" alt="image" src="https://github.com/user-attachments/assets/9ad6f525-47e8-4e09-9a58-74548262d9da" />
+<img width="1600" height="539" alt="WhatsApp Image 2026-12-05 at 8 56 48 PM" src="https://github.com/user-attachments/assets/a756f9af-3f00-4e7a-94cd-43e14240e32a" />
 
 **Figure 4:** Full wave bridge rectifier with filter
 
@@ -152,7 +152,8 @@ Vm – peak output voltage; Im – peak load current (Im = Vm / RL); RL – load
  <img width="1600" height="371" alt="WhatsApp Image 2026-12-05 at 7 55 30 PM" src="https://github.com/user-attachments/assets/e0f64667-f2e3-40e0-86bd-42e5c1f37d7f" />
 
 ## Full wave rectifier:
-<img width="815" height="307" alt="image" src="https://github.com/user-attachments/assets/bb766d81-bdb1-4c6b-8f92-9e5686c6ae60" />
+<img width="1452" height="461" alt="WhatsApp Image 2026-12-05 at 8 46 50 PM" src="https://github.com/user-attachments/assets/4d1bc875-ef96-4c30-97a2-0308d9747be8" />
+
 
 
 
